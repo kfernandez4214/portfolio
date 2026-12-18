@@ -152,6 +152,8 @@ img {
 	font-weight:600;
 	color: #58382a;
 	padding-bottom: 10px;
+	max-width: 1500px;
+	margin: 0 auto;
 }
 
 .lead2 {
